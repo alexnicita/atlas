@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Atlas">
+  <path fill="none" stroke="#a4afff" stroke-width="3.4" stroke-linecap="round" d="M5 46C-3 37 52 12 59 21"/>
+  <path fill="#a4afff" d="M28.37 8.67a4 4 0 0 1 7.26-3.34l9.72 21.12-6.81 4.33ZM42.74 39.91l6.84-4.25 9.05 19.67a4 4 0 0 1-7.26 3.34Z"/>
+  <path fill="#74efd5" d="M28.37 5.33a4 4 0 0 1 7.26 3.34L21.51 39.38Q16.1 41.8 11.3 42.43ZM6.76 52.3Q10 53.4 15.82 51.75l-3.19 6.92a4 4 0 0 1-7.26-3.34Z"/>
+  <path fill="none" stroke="#74efd5" stroke-width="5" stroke-linecap="round" d="M5 46C12 54 55 29 59 21"/>
+  <circle cx="58.5" cy="21.5" r="5.2" fill="#74efd5"/>
+</svg>
