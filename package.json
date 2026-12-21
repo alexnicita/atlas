@@ -1,0 +1,44 @@
+{
+  "name": "linkedin-atlas",
+  "version": "1.0.0",
+  "description": "An open-source, local-first network explorer for your LinkedIn data export",
+  "repository": "github:alexnicita/linkedin-atlas",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build && node scripts/portable.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run typecheck && npm test && npm run format:check && npm run build",
+    "artwork": "node --import tsx scripts/preview.ts"
+  },
+  "dependencies": {
+    "d3": "7.9.0",
+    "fflate": "0.8.3",
+    "lucide-react": "0.575.0",
+    "papaparse": "5.7.1",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/d3": "7.4.3",
+    "@types/node": "22.19.19",
+    "@types/papaparse": "5.5.2",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "0.180.0",
+    "prettier": "3.6.2",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.1"
+  }
+}

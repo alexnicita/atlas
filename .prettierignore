@@ -1,0 +1,4 @@
+package-lock.json
+dist/
+docs/preview.svg
+public/mark.svg
