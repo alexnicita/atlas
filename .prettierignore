@@ -1,4 +1,7 @@
 package-lock.json
 dist/
-docs/preview.svg
+docs/*.svg
 public/mark.svg
+src/engine/wasm.generated.ts
+test-results/
+playwright-report/
