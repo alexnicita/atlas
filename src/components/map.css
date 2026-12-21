@@ -1,0 +1,98 @@
+.atlas-map {
+  position: absolute;
+  inset: 0;
+  isolation: isolate;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  background: radial-gradient(ellipse at 49% 48%, #19334b44, transparent 73%);
+}
+.atlas-map > canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  outline-offset: -3px;
+  cursor: grab;
+}
+.atlas-map > canvas:focus-visible,
+.atlas-map .map-caption:focus-visible {
+  outline: 2px solid #95ddff;
+}
+.atlas-map .map-caption,
+.atlas-map .map-tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  max-width: min(235px, 82%);
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+  font-family: inherit;
+  letter-spacing: 0.01em;
+  color: #f4f8ff;
+}
+.atlas-map .map-caption {
+  display: block;
+  min-width: 0;
+  min-height: 0;
+  width: max-content;
+  height: 24px;
+  font-size: 12px;
+  line-height: 22px;
+  font-weight: 580;
+  background: #080e18c9;
+  border-radius: 7px;
+  border: 1px solid #cfebff1c;
+  text-shadow: 0 1px 3px #060c15;
+  box-shadow: 0 1px 12px #070e183d;
+  padding: 0 8px;
+  cursor: pointer;
+  pointer-events: auto;
+  transition:
+    border-color 0.14s,
+    background-color 0.14s;
+}
+.atlas-map .map-caption::before {
+  content: '';
+  display: inline-block;
+  vertical-align: 1px;
+  height: 6px;
+  width: 6px;
+  border-radius: 50%;
+  margin-right: 6px;
+  background: var(--tint);
+  box-shadow: 0 0 8px var(--tint);
+}
+.atlas-map .map-caption:hover,
+.atlas-map .map-caption:focus-visible {
+  background: #101f30;
+  border-color: var(--tint);
+}
+.atlas-map .map-tip {
+  z-index: 2;
+  padding: 8px 11px;
+  max-width: min(294px, 85%);
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 600;
+  border-radius: 8px;
+  border: 1px solid #adc8ea38;
+  border-left: 3px solid var(--tint);
+  background: #0b1524f5;
+  box-shadow: 0 5px 24px #03081199;
+}
+.atlas-map .map-tip small {
+  display: block;
+  font-size: 12px;
+  color: #b6c7dc;
+  font-weight: 430;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.atlas-map .map-tip [hidden],
+.atlas-map .map-tip[hidden] {
+  display: none;
+}
