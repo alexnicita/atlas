@@ -1,8 +1,8 @@
 {
-  "name": "linkedin-atlas",
+  "name": "atlas",
   "version": "1.0.0",
-  "description": "An open-source, local-first network explorer for your LinkedIn data export",
-  "repository": "github:alexnicita/linkedin-atlas",
+  "description": "A local-first 3D network explorer for LinkedIn exports, powered by Three.js, D3 and Rust/WebAssembly",
+  "repository": "github:alexnicita/atlas",
   "license": "MIT",
   "private": true,
   "type": "module",
@@ -18,7 +18,12 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "check": "npm run typecheck && npm test && npm run format:check && npm run build",
-    "artwork": "node --import tsx scripts/preview.ts"
+    "artwork": "node --import tsx scripts/preview.ts && node --import tsx scripts/gallery.ts && node --import tsx scripts/charts.ts",
+    "wasm:build": "node scripts/wasm.mjs",
+    "wasm:check": "node scripts/wasm.mjs --check",
+    "benchmark": "node --import tsx scripts/benchmark.ts",
+    "test:browser": "playwright test",
+    "benchmark:scale": "node --import tsx scripts/scale.ts"
   },
   "dependencies": {
     "d3": "7.9.0",
@@ -30,6 +35,7 @@
     "three": "0.180.0"
   },
   "devDependencies": {
+    "@playwright/test": "1.58.2",
     "@types/d3": "7.4.3",
     "@types/node": "22.19.19",
     "@types/papaparse": "5.5.2",

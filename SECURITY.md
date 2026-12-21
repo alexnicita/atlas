@@ -1,6 +1,6 @@
 # Reporting a security or privacy issue
 
-Please report problems in the latest release privately through **Security → Report a vulnerability** on the [repository](https://github.com/alexnicita/linkedin-atlas/security). If that option is unavailable, open a public issue asking for a private reporting channel. Leave out the details until a private channel is available.
+Please report problems in the latest release privately through **Security → Report a vulnerability** on the [repository](https://github.com/alexnicita/atlas/security). If that option is unavailable, open a public issue asking for a private reporting channel. Leave out the details until a private channel is available.
 
 Include your browser version, the release or commit you tested, expected behavior and steps to reproduce with invented data. Never attach a LinkedIn export, a real profile, message contents, screenshots of a personal network or credentials.
 

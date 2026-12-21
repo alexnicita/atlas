@@ -41,3 +41,13 @@ data/
 snapshots/
 Downloads/
 artifacts/
+!docs/similarity.svg
+!docs/employers.svg
+!docs/messages.svg
+!docs/path.svg
+!docs/chord.svg
+!docs/matrix.svg
+!docs/roles.svg
+!docs/cohorts.svg
+test-results/
+playwright-report/

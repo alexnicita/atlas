@@ -1,0 +1,36 @@
+name: Bug report
+description: Show how to reproduce a problem with the demo or invented data.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Please leave out real exports, contact details, messages, file paths and screenshots of your network.
+        For a possible data exposure, see the [security policy](https://github.com/alexnicita/atlas/blob/main/SECURITY.md).
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce this?
+      description: Start from the demo if possible. For import bugs, paste only the minimum rows you invented from scratch.
+      placeholder: |
+        1. Open the demo.
+        2. Select …
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, operating system and Atlas version or commit
+      description: Include whatever you know. Leave out device and account names.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I checked that this report contains no real network data.
+          required: true

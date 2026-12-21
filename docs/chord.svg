@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+<title id="title">Community overlap · Atlas synthetic demo</title>
+<desc id="desc">461 of 3,696 modeled links cross community boundaries. Ribbon widths show the number of links between groups. The list counts each link at both ends.</desc>
+<rect width="800" height="500" fill="#080e18"/>
+<g font-family="Arial,sans-serif">
+<text x="32" y="55" font-size="34" fill="#f5f8ff" text-anchor="start" font-weight="700" letter-spacing="-1">Community overlap</text>
+<text x="768" y="52" font-size="15" fill="#74efd5" text-anchor="end" font-weight="700" letter-spacing="2">SYNTHETIC DEMO</text>
+<text x="32" y="88" font-size="21" fill="#c8d5e6" text-anchor="start" font-weight="400" letter-spacing="0">461 of 3,696 modeled links cross community boundaries.</text>
+<g transform="translate(216,292)">
+<defs>
+<linearGradient id="c0" gradientUnits="userSpaceOnUse" x1="103.9" y1="-87.7" x2="125.7" y2="-51.8"><stop stop-color="#58e1c5"/><stop offset="1" stop-color="#ff8379"/></linearGradient>
+<linearGradient id="c1" gradientUnits="userSpaceOnUse" x1="37.8" y1="-130.7" x2="132.2" y2="-31.8"><stop stop-color="#58e1c5"/><stop offset="1" stop-color="#cf93ff"/></linearGradient>
+<linearGradient id="c2" gradientUnits="userSpaceOnUse" x1="82.3" y1="-108.3" x2="120.9" y2="62.2"><stop stop-color="#58e1c5"/><stop offset="1" stop-color="#6de5fa"/></linearGradient>
+<linearGradient id="c3" gradientUnits="userSpaceOnUse" x1="14" y1="-135.3" x2="75.5" y2="113.1"><stop stop-color="#58e1c5"/><stop offset="1" stop-color="#ffdb6c"/></linearGradient>
+<linearGradient id="c4" gradientUnits="userSpaceOnUse" x1="89.8" y1="-102.1" x2="-36.9" y2="130.9"><stop stop-color="#58e1c5"/><stop offset="1" stop-color="#9eacff"/></linearGradient>
+<linearGradient id="c5" gradientUnits="userSpaceOnUse" x1="95.3" y1="-97.1" x2="-117.8" y2="68"><stop stop-color="#58e1c5"/><stop offset="1" stop-color="#b7eb72"/></linearGradient>
+<linearGradient id="c6" gradientUnits="userSpaceOnUse" x1="71.8" y1="-115.5" x2="-135.7" y2="8.8"><stop stop-color="#58e1c5"/><stop offset="1" stop-color="#ff82ad"/></linearGradient>
+<linearGradient id="c7" gradientUnits="userSpaceOnUse" x1="100.2" y1="-92" x2="-107.5" y2="-83.3"><stop stop-color="#58e1c5"/><stop offset="1" stop-color="#ffad68"/></linearGradient>
+<linearGradient id="c8" gradientUnits="userSpaceOnUse" x1="56.7" y1="-123.6" x2="-74.4" y2="-113.9"><stop stop-color="#58e1c5"/><stop offset="1" stop-color="#69c6ff"/></linearGradient>
+<linearGradient id="c9" gradientUnits="userSpaceOnUse" x1="121.5" y1="-61" x2="126.5" y2="49.9"><stop stop-color="#ff8379"/><stop offset="1" stop-color="#cf93ff"/></linearGradient>
+<linearGradient id="c10" gradientUnits="userSpaceOnUse" x1="127.8" y1="-46.5" x2="91.4" y2="100.7"><stop stop-color="#ff8379"/><stop offset="1" stop-color="#6de5fa"/></linearGradient>
+<linearGradient id="c11" gradientUnits="userSpaceOnUse" x1="123.8" y1="-56.2" x2="10.5" y2="135.6"><stop stop-color="#ff8379"/><stop offset="1" stop-color="#ffdb6c"/></linearGradient>
+<linearGradient id="c12" gradientUnits="userSpaceOnUse" x1="127" y1="-48.5" x2="-59.1" y2="122.5"><stop stop-color="#ff8379"/><stop offset="1" stop-color="#9eacff"/></linearGradient>
+<linearGradient id="c13" gradientUnits="userSpaceOnUse" x1="110.7" y1="-79.1" x2="-108.6" y2="81.9"><stop stop-color="#ff8379"/><stop offset="1" stop-color="#b7eb72"/></linearGradient>
+<linearGradient id="c14" gradientUnits="userSpaceOnUse" x1="115.1" y1="-72.5" x2="-134.2" y2="-21.9"><stop stop-color="#ff8379"/><stop offset="1" stop-color="#ff82ad"/></linearGradient>
+<linearGradient id="c15" gradientUnits="userSpaceOnUse" x1="118.7" y1="-66.4" x2="-103" y2="-88.8"><stop stop-color="#ff8379"/><stop offset="1" stop-color="#ffad68"/></linearGradient>
+<linearGradient id="c16" gradientUnits="userSpaceOnUse" x1="132.4" y1="31" x2="105.6" y2="85.7"><stop stop-color="#cf93ff"/><stop offset="1" stop-color="#6de5fa"/></linearGradient>
+<linearGradient id="c17" gradientUnits="userSpaceOnUse" x1="135.8" y1="7.5" x2="36" y2="131.1"><stop stop-color="#cf93ff"/><stop offset="1" stop-color="#ffdb6c"/></linearGradient>
+<linearGradient id="c18" gradientUnits="userSpaceOnUse" x1="130.5" y1="38.2" x2="-44.1" y2="128.7"><stop stop-color="#cf93ff"/><stop offset="1" stop-color="#9eacff"/></linearGradient>
+<linearGradient id="c19" gradientUnits="userSpaceOnUse" x1="128.5" y1="44.5" x2="-121" y2="62.2"><stop stop-color="#cf93ff"/><stop offset="1" stop-color="#b7eb72"/></linearGradient>
+<linearGradient id="c20" gradientUnits="userSpaceOnUse" x1="125.4" y1="52.7" x2="-132.6" y2="-30.1"><stop stop-color="#cf93ff"/><stop offset="1" stop-color="#ff82ad"/></linearGradient>
+<linearGradient id="c21" gradientUnits="userSpaceOnUse" x1="135.5" y1="-11.8" x2="-128.2" y2="-45.3"><stop stop-color="#cf93ff"/><stop offset="1" stop-color="#ffad68"/></linearGradient>
+<linearGradient id="c22" gradientUnits="userSpaceOnUse" x1="134.2" y1="21.9" x2="-44" y2="-128.7"><stop stop-color="#cf93ff"/><stop offset="1" stop-color="#69c6ff"/></linearGradient>
+<linearGradient id="c23" gradientUnits="userSpaceOnUse" x1="90.4" y1="101.6" x2="-2.2" y2="136"><stop stop-color="#6de5fa"/><stop offset="1" stop-color="#ffdb6c"/></linearGradient>
+<linearGradient id="c24" gradientUnits="userSpaceOnUse" x1="110.6" y1="79.1" x2="-11.4" y2="135.5"><stop stop-color="#6de5fa"/><stop offset="1" stop-color="#9eacff"/></linearGradient>
+<linearGradient id="c25" gradientUnits="userSpaceOnUse" x1="115.7" y1="71.4" x2="-96.2" y2="96.2"><stop stop-color="#6de5fa"/><stop offset="1" stop-color="#b7eb72"/></linearGradient>
+<linearGradient id="c26" gradientUnits="userSpaceOnUse" x1="93.6" y1="98.6" x2="-133.2" y2="-27.5"><stop stop-color="#6de5fa"/><stop offset="1" stop-color="#ff82ad"/></linearGradient>
+<linearGradient id="c27" gradientUnits="userSpaceOnUse" x1="101" y1="91.1" x2="-88.4" y2="-103.4"><stop stop-color="#6de5fa"/><stop offset="1" stop-color="#ffad68"/></linearGradient>
+<linearGradient id="c28" gradientUnits="userSpaceOnUse" x1="97.1" y1="95.3" x2="-7" y2="-135.8"><stop stop-color="#6de5fa"/><stop offset="1" stop-color="#69c6ff"/></linearGradient>
+<linearGradient id="c29" gradientUnits="userSpaceOnUse" x1="0.4" y1="136" x2="-55.9" y2="124"><stop stop-color="#ffdb6c"/><stop offset="1" stop-color="#9eacff"/></linearGradient>
+<linearGradient id="c30" gradientUnits="userSpaceOnUse" x1="5.2" y1="135.9" x2="-123.5" y2="57"><stop stop-color="#ffdb6c"/><stop offset="1" stop-color="#b7eb72"/></linearGradient>
+<linearGradient id="c31" gradientUnits="userSpaceOnUse" x1="54.3" y1="124.7" x2="-129.6" y2="41.1"><stop stop-color="#ffdb6c"/><stop offset="1" stop-color="#ff82ad"/></linearGradient>
+<linearGradient id="c32" gradientUnits="userSpaceOnUse" x1="23.2" y1="134" x2="-111.9" y2="-77.3"><stop stop-color="#ffdb6c"/><stop offset="1" stop-color="#ffad68"/></linearGradient>
+<linearGradient id="c33" gradientUnits="userSpaceOnUse" x1="16.2" y1="135" x2="-12.7" y2="-135.4"><stop stop-color="#ffdb6c"/><stop offset="1" stop-color="#69c6ff"/></linearGradient>
+<linearGradient id="c34" gradientUnits="userSpaceOnUse" x1="-20.2" y1="134.5" x2="-113.6" y2="74.7"><stop stop-color="#9eacff"/><stop offset="1" stop-color="#b7eb72"/></linearGradient>
+<linearGradient id="c35" gradientUnits="userSpaceOnUse" x1="-60.7" y1="121.7" x2="-132.4" y2="-31"><stop stop-color="#9eacff"/><stop offset="1" stop-color="#ff82ad"/></linearGradient>
+<linearGradient id="c36" gradientUnits="userSpaceOnUse" x1="-50.6" y1="126.2" x2="-98.3" y2="-94"><stop stop-color="#9eacff"/><stop offset="1" stop-color="#ffad68"/></linearGradient>
+<linearGradient id="c37" gradientUnits="userSpaceOnUse" x1="-28.8" y1="132.9" x2="-34.7" y2="-131.5"><stop stop-color="#9eacff"/><stop offset="1" stop-color="#69c6ff"/></linearGradient>
+<linearGradient id="c38" gradientUnits="userSpaceOnUse" x1="-86.7" y1="104.7" x2="-133.9" y2="23.6"><stop stop-color="#b7eb72"/><stop offset="1" stop-color="#ff82ad"/></linearGradient>
+<linearGradient id="c39" gradientUnits="userSpaceOnUse" x1="-102.8" y1="89.1" x2="-116.7" y2="-69.9"><stop stop-color="#b7eb72"/><stop offset="1" stop-color="#ffad68"/></linearGradient>
+<linearGradient id="c40" gradientUnits="userSpaceOnUse" x1="-72.9" y1="114.8" x2="-57.5" y2="-123.3"><stop stop-color="#b7eb72"/><stop offset="1" stop-color="#69c6ff"/></linearGradient>
+<linearGradient id="c41" gradientUnits="userSpaceOnUse" x1="-135.9" y1="-4.4" x2="-121.9" y2="-60.3"><stop stop-color="#ff82ad"/><stop offset="1" stop-color="#ffad68"/></linearGradient>
+<linearGradient id="c42" gradientUnits="userSpaceOnUse" x1="-135.2" y1="-14.5" x2="-26.6" y2="-133.4"><stop stop-color="#ff82ad"/><stop offset="1" stop-color="#69c6ff"/></linearGradient>
+<linearGradient id="c43" gradientUnits="userSpaceOnUse" x1="-93.3" y1="-98.9" x2="-19.2" y2="-134.6"><stop stop-color="#ffad68"/><stop offset="1" stop-color="#69c6ff"/></linearGradient>
+</defs>
+<path d="M102.55303066356281,-89.32455374485981A136,136,0,0,1,105.30149947640446,-86.06738178904243Q0,0,124.91980928703349,-53.76840380456891A136,136,0,0,1,126.54320844945293,-49.827867657750545Q0,0,102.55303066356281,-89.32455374485981Z" fill="url(#c0)" opacity="0.56"><title>Engineering ↔ Marketing · 5 links</title></path>
+<path d="M28.013298552496092,-133.08363950617192A136,136,0,0,1,47.30052987329027,-127.50945013490559Q0,0,129.5265449672335,-41.45930714388799A136,136,0,0,1,134.2188157001155,-21.938767332245988Q0,0,28.013298552496092,-133.08363950617192Z" fill="url(#c1)" opacity="0.56"><title>Engineering ↔ Investment · 23 links</title></path>
+<path d="M77.73825134860725,-111.59195435720606A136,136,0,0,1,86.73047790703237,-104.75602227088318Q0,0,123.41076910185484,57.14702152946093A136,136,0,0,1,118.24281668368579,67.19104332206994Q0,0,77.73825134860725,-111.59195435720606Z" fill="url(#c2)" opacity="0.56"><title>Engineering ↔ Operations · 13 links</title></path>
+<path d="M0.06799999716666753,-135.99998300000036A136,136,0,0,1,27.88020092852243,-133.11158625824132Q0,0,86.69503239854173,104.78535850688206A136,136,0,0,1,63.43277916301503,120.30080019541087Q0,0,0.06799999716666753,-135.99998300000036Z" fill="url(#c3)" opacity="0.96"><title>Engineering ↔ Data science · 32 links</title></path>
+<path d="M86.83519054660856,-104.66923942942447A136,136,0,0,1,92.67788262021232,-99.53295973211159Q0,0,-33.15535324181764,131.8966358608524A136,136,0,0,1,-40.642666519666655,129.78510568694378Q0,0,86.83519054660856,-104.66923942942447Z" fill="url(#c4)" opacity="0.56"><title>Engineering ↔ Learning · 9 links</title></path>
+<path d="M92.77736922441814,-99.44023209846199A136,136,0,0,1,97.70152098683255,-94.60662131616115Q0,0,-116.03253507506574,70.93976884691436A136,136,0,0,1,-119.48122576296609,64.96334882207913Q0,0,92.77736922441814,-99.44023209846199Z" fill="url(#c5)" opacity="0.56"><title>Engineering ↔ Product · 8 links</title></path>
+<path d="M65.79515951817044,-119.0251947445519A136,136,0,0,1,77.62662054372628,-111.66963679962576Q0,0,-135.08996771992943,15.706706256514146A136,136,0,0,1,-135.98803277211928,1.8041459943736737Q0,0,65.79515951817044,-119.0251947445519Z" fill="url(#c6)" opacity="0.56"><title>Engineering ↔ Sales · 16 links</title></path>
+<path d="M97.7960787416245,-94.5088725081512A136,136,0,0,1,102.46365484819432,-89.42706209615802Q0,0,-109.55733013289694,-80.58034136283757A136,136,0,0,1,-105.3293255598138,-86.03332596799193Q0,0,97.7960787416245,-94.5088725081512Z" fill="url(#c7)" opacity="0.56"><title>Engineering ↔ Talent · 8 links</title></path>
+<path d="M47.42801565191062,-127.46208585819596A136,136,0,0,1,65.67610144568641,-119.09093038051181Q0,0,-82.56448556205083,-108.06991127910626A136,136,0,0,1,-65.75488773114597,-119.04744742943626Q0,0,47.42801565191062,-127.46208585819596Z" fill="url(#c8)" opacity="0.56"><title>Engineering ↔ Design · 23 links</title></path>
+<path d="M120.37488087032149,-63.292085251284846A136,136,0,0,1,122.6811149158593,-58.697053103215715Q0,0,127.45406122733502,47.44957614835707A136,136,0,0,1,125.56953720183317,52.23304822540454Q0,0,120.37488087032149,-63.292085251284846Z" fill="url(#c9)" opacity="0.56"><title>Marketing ↔ Investment · 6 links</title></path>
+<path d="M127.53343744151142,-47.23581622404859A136,136,0,0,1,128.08811533486136,-45.71033482663687Q0,0,91.96443084428293,100.19253195466767A136,136,0,0,1,90.76207851809008,101.28299513282599Q0,0,127.53343744151142,-47.23581622404859Z" fill="url(#c10)" opacity="0.56"><title>Marketing ↔ Operations · 2 links</title></path>
+<path d="M122.73975061862731,-58.574342660222605A136,136,0,0,1,124.86597843229089,-53.89329670883632Q0,0,13.059866123570373,135.3714884930886A136,136,0,0,1,7.9339015833129265,135.76838072860082Q0,0,122.73975061862731,-58.574342660222605Z" fill="url(#c11)" opacity="0.56"><title>Marketing ↔ Data science · 6 links</title></path>
+<path d="M126.5929730372071,-49.70129955645987A136,136,0,0,1,127.4861378664466,-47.36332602232839Q0,0,-57.96481206494058,123.02877940659299A136,136,0,0,1,-60.218966358082014,121.94128132328358Q0,0,126.5929730372071,-49.70129955645987Z" fill="url(#c12)" opacity="0.56"><title>Marketing ↔ Learning · 3 links</title></path>
+<path d="M108.0838761395766,-82.5462035386526A136,136,0,0,1,113.11753830091794,-75.50114256579408Q0,0,-105.91242248673005,85.31446983362433A136,136,0,0,1,-111.12664024175733,78.40197592267073Q0,0,108.0838761395766,-82.5462035386526Z" fill="url(#c13)" opacity="0.56"><title>Marketing ↔ Product · 10 links</title></path>
+<path d="M113.19298287213576,-75.38798729577795A136,136,0,0,1,116.87093980823359,-69.54986289231807Q0,0,-134.73515658046503,-18.50506906870574A136,136,0,0,1,-133.62317537368162,-25.314956114011466Q0,0,113.19298287213576,-75.38798729577795Z" fill="url(#c14)" opacity="0.56"><title>Marketing ↔ Sales · 8 links</title></path>
+<path d="M116.94043122406921,-69.4329571970598A136,136,0,0,1,120.31152860818347,-63.4124284660527Q0,0,-105.24323958352628,-86.1386122593375A136,136,0,0,1,-100.738874614819,-91.36563435635841Q0,0,116.94043122406921,-69.4329571970598Z" fill="url(#c15)" opacity="0.56"><title>Marketing ↔ Talent · 8 links</title></path>
+<path d="M133.2574404704157,27.174520405586076A136,136,0,0,1,131.48565469926416,34.749426014049114Q0,0,107.97330654686752,82.69077985686297A136,136,0,0,1,103.06858958475304,88.72917130803002Q0,0,133.2574404704157,27.174520405586076Z" fill="url(#c16)" opacity="0.56"><title>Investment ↔ Operations · 9 links</title></path>
+<path d="M135.98976892380225,-1.6681570821933243A136,136,0,0,1,134.97994028383835,16.62575474892607Q0,0,44.77427386860108,128.4183180061922A136,136,0,0,1,27.106892399964348,133.2712136375172Q0,0,135.98976892380225,-1.6681570821933243Z" fill="url(#c17)" opacity="0.56"><title>Investment ↔ Data science · 21 links</title></path>
+<path d="M131.4508395362198,34.880894272122546A136,136,0,0,1,129.51251124462541,41.503125558333295Q0,0,-40.77243128239117,129.74439813465045A136,136,0,0,1,-47.30052987329037,127.50945013490556Q0,0,131.4508395362198,34.880894272122546Z" fill="url(#c18)" opacity="0.56"><title>Investment ↔ Learning · 8 links</title></path>
+<path d="M129.47094336973404,41.63261729643145A136,136,0,0,1,127.50144706854981,47.32209838358598Q0,0,-119.54612936035306,64.84383513455795A136,136,0,0,1,-122.29891889529166,59.489280017855904Q0,0,129.47094336973404,41.63261729643145Z" fill="url(#c19)" opacity="0.56"><title>Investment ↔ Product · 7 links</title></path>
+<path d="M125.51724137754991,52.35859162515618A136,136,0,0,1,125.22908748302368,53.044091548156466Q0,0,-132.70512330518625,-29.754835717162212A136,136,0,0,1,-132.54045107341105,-30.47997423320321Q0,0,125.51724137754991,52.35859162515618Z" fill="url(#c20)" opacity="0.56"><title>Investment ↔ Sales · 1 links</title></path>
+<path d="M134.24068735438905,-21.804537569532922A136,136,0,0,1,135.98803277211928,-1.8041459943736946Q0,0,-131.23457451419267,-35.68594193907188A136,136,0,0,1,-124.55097231620434,-54.617353424420884Q0,0,134.24068735438905,-21.804537569532922Z" fill="url(#c21)" opacity="0.56"><title>Investment ↔ Talent · 23 links</title></path>
+<path d="M134.96324704189584,16.76072635383657A136,136,0,0,1,133.28454835757753,27.041249400066164Q0,0,-48.902972444700715,-126.90350383686355A136,136,0,0,1,-39.04670948476985,-130.27415122890645Q0,0,134.96324704189584,16.76072635383657Z" fill="url(#c22)" opacity="0.56"><title>Investment ↔ Design · 12 links</title></path>
+<path d="M90.66075015880227,101.37370655472371A136,136,0,0,1,90.10512049013427,101.86789121925706Q0,0,-1.8731559694918147,135.98709970697206A136,136,0,0,1,-2.616655902231387,135.97482528721747Q0,0,90.66075015880227,101.37370655472371Z" fill="url(#c23)" opacity="0.56"><title>Operations ↔ Data science · 1 links</title></path>
+<path d="M113.09198865013266,75.5394076172051A136,136,0,0,1,108.0559433262938,82.58276522292519Q0,0,-7.1015861199919215,135.81445974041327A136,136,0,0,1,-15.729557520659792,135.0873088791255Q0,0,113.09198865013266,75.5394076172051Z" fill="url(#c24)" opacity="0.56"><title>Operations ↔ Learning · 10 links</title></path>
+<path d="M118.17556653015882,67.30925252352762A136,136,0,0,1,113.16747149917035,75.42627787770299Q0,0,-92.74372178200116,99.47161439336733A136,136,0,0,1,-99.48730127158183,92.72689407985966Q0,0,118.17556653015882,67.30925252352762Z" fill="url(#c25)" opacity="0.56"><title>Operations ↔ Product · 11 links</title></path>
+<path d="M95.15584134455277,97.16669109324604A136,136,0,0,1,92.06457737732724,100.100517442889Q0,0,-133.59779361020463,-25.44856660963766A136,136,0,0,1,-132.73481178338818,-29.62211573855788Q0,0,95.15584134455277,97.16669109324604Z" fill="url(#c26)" opacity="0.56"><title>Operations ↔ Sales · 5 links</title></path>
+<path d="M102.9798088939427,88.8321955158547A136,136,0,0,1,98.947257153431,93.302949052068Q0,0,-90.6607501588025,-101.37370655472351A136,136,0,0,1,-86.08519310202468,-105.28693902183274Q0,0,102.9798088939427,88.8321955158547Z" fill="url(#c27)" opacity="0.56"><title>Operations ↔ Talent · 7 links</title></path>
+<path d="M98.85390474630498,93.40184964125956A136,136,0,0,1,95.25296044153485,97.07148668441931Q0,0,-9.553737908430172,-135.66401915016755A136,136,0,0,1,-4.419221936926401,-135.92818132187375Q0,0,98.85390474630498,93.40184964125956Z" fill="url(#c28)" opacity="0.56"><title>Operations ↔ Design · 6 links</title></path>
+<path d="M2.524650632992676,135.97656466899483A136,136,0,0,1,-1.7371679558714663,135.98890486908516Q0,0,-53.95665583833905,124.8386129798911A136,136,0,0,1,-57.84175432363513,123.08668269461256Q0,0,2.524650632992676,135.97656466899483Z" fill="url(#c29)" opacity="0.56"><title>Data science ↔ Learning · 5 links</title></path>
+<path d="M7.798129258261942,135.7762467446771A136,136,0,0,1,2.6606259126736846,135.97397203050593Q0,0,-122.35834701594031,59.36695137470619A136,136,0,0,1,-124.51480557573274,54.69975495774615Q0,0,7.798129258261942,135.7762467446771Z" fill="url(#c30)" opacity="0.56"><title>Data science ↔ Product · 6 links</title></path>
+<path d="M63.312446666482835,120.36417281360666A136,136,0,0,1,44.90266977806913,128.37347953063232Q0,0,-126.25177772383219,50.561730800795075A136,136,0,0,1,-132.31978223133953,31.42411860738314Q0,0,63.312446666482835,120.36417281360666Z" fill="url(#c31)" opacity="0.56"><title>Data science ↔ Sales · 23 links</title></path>
+<path d="M26.97360765509364,133.2982538897981A136,136,0,0,1,19.30778280945422,134.6224703494292Q0,0,-114.05962697370931,-74.07024702684797A136,136,0,0,1,-109.63785568216925,-80.47074376079688Q0,0,26.97360765509364,133.2982538897981Z" fill="url(#c32)" opacity="0.56"><title>Data science ↔ Talent · 9 links</title></path>
+<path d="M19.17315070765128,134.64171081779114A136,136,0,0,1,13.195231059569018,135.35836094340306Q0,0,-15.683854542933213,-135.09262269523126A136,136,0,0,1,-9.68939712810104,-135.6543975818475Q0,0,19.17315070765128,134.64171081779114Z" fill="url(#c33)" opacity="0.56"><title>Data science ↔ Design · 7 links</title></path>
+<path d="M-15.864636942246248,135.07151178057762A136,136,0,0,1,-24.42757205731204,133.7882420969228Q0,0,-111.20498664129754,78.29081009996534A136,136,0,0,1,-115.96153730177939,71.05576589276924Q0,0,-15.864636942246248,135.07151178057762Z" fill="url(#c34)" opacity="0.56"><title>Learning ↔ Product · 10 links</title></path>
+<path d="M-60.34087750960113,121.88100139632638A136,136,0,0,1,-61.006376480501366,121.54925762306955Q0,0,-132.50990483403783,-30.612499422200745A136,136,0,0,1,-132.3405461275556,-31.336557734702325Q0,0,-60.34087750960113,121.88100139632638Z" fill="url(#c35)" opacity="0.56"><title>Learning ↔ Sales · 1 links</title></path>
+<path d="M-47.42801565191072,127.46208585819593A136,136,0,0,1,-53.83179026783994,124.89250720743536Q0,0,-100.64745862625709,-91.46632753137007A136,136,0,0,1,-95.87878948910357,-96.45339665405342Q0,0,-47.42801565191072,127.46208585819593Z" fill="url(#c36)" opacity="0.56"><title>Learning ↔ Talent · 8 links</title></path>
+<path d="M-24.561348063325898,133.76374763482127A136,136,0,0,1,-33.023440050264334,131.92972526025588Q0,0,-38.91641583190025,-130.3131327948132A136,136,0,0,1,-30.54525032778143,-132.52542277771903Q0,0,-24.561348063325898,133.76374763482127Z" fill="url(#c37)" opacity="0.56"><title>Learning ↔ Design · 10 links</title></path>
+<path d="M-80.5618077596883,109.57095933910146A136,136,0,0,1,-92.64420381232934,99.56430836388903Q0,0,-132.35114018482398,31.291783135147053A136,136,0,0,1,-135.07419347131247,15.841788348366652Q0,0,-80.5618077596883,109.57095933910146Z" fill="url(#c38)" opacity="0.56"><title>Product ↔ Sales · 18 links</title></path>
+<path d="M-99.57997840656074,92.62736043172609A136,136,0,0,1,-105.82705507490866,85.42033958122767Q0,0,-119.03632279006347,-65.77502456571048A136,136,0,0,1,-114.13364017858241,-73.95615038376373Q0,0,-99.57997840656074,92.62736043172609Z" fill="url(#c39)" opacity="0.56"><title>Product ↔ Talent · 11 links</title></path>
+<path d="M-64.98355904485169,119.47023501217478A136,136,0,0,1,-80.45219653771046,109.6514663479591Q0,0,-65.63580742611671,-119.11314278248946A136,136,0,0,1,-49.029851475902746,-126.85453742082275Q0,0,-64.98355904485169,119.47023501217478Z" fill="url(#c40)" opacity="0.56"><title>Product ↔ Design · 21 links</title></path>
+<path d="M-135.98976892380225,1.6681570821932579A136,136,0,0,1,-135.59408088752977,-10.499772772114422Q0,0,-124.49629269640184,-54.741877067304195A136,136,0,0,1,-119.10203828551025,-65.65595537525023Q0,0,-135.98976892380225,1.6681570821932579Z" fill="url(#c41)" opacity="0.56"><title>Sales ↔ Talent · 14 links</title></path>
+<path d="M-135.58351331947281,-10.635361580517037A136,136,0,0,1,-134.75359427887688,-18.370324682047325Q0,0,-30.412709654467466,-132.55590176025004A136,136,0,0,1,-22.783704520143647,-134.077972867801Q0,0,-135.58351331947281,-10.635361580517037Z" fill="url(#c42)" opacity="0.56"><title>Sales ↔ Design · 9 links</title></path>
+<path d="M-95.78228816913429,-96.54922720086846A136,136,0,0,1,-90.76207851809033,-101.28299513282576Q0,0,-22.64961517777094,-134.10068952954302A136,136,0,0,1,-15.818939301186315,-135.07687129699661Q0,0,-95.78228816913429,-96.54922720086846Z" fill="url(#c43)" opacity="0.56"><title>Talent ↔ Design · 8 links</title></path>
+<path d="M0,-152.987A2,2,0,0,1,2.026,-154.987A155,155,0,0,1,118.77,-99.593A2,2,0,0,1,118.502,-96.758L109.981,-89.801A2,2,0,0,1,107.185,-90.063A140,140,0,0,0,1.972,-139.986A2,2,0,0,1,0,-141.986Z" fill="#58e1c5"/>
+<text x="74.6" y="-150.2" font-size="20" fill="#58e1c5" text-anchor="middle" font-weight="700" letter-spacing="0">01</text>
+<path d="M121.538,-92.917A2,2,0,0,1,124.357,-92.522A155,155,0,0,1,145.316,-53.928A2,2,0,0,1,144.113,-51.348L133.75,-47.655A2,2,0,0,1,131.204,-48.842A140,140,0,0,0,112.407,-83.455A2,2,0,0,1,112.798,-86.236Z" fill="#ff8379"/>
+<text x="152.9" y="-76" font-size="20" fill="#ff8379" text-anchor="middle" font-weight="700" letter-spacing="0">09</text>
+<path d="M145.682,-46.711A2,2,0,0,1,148.205,-45.392A155,155,0,0,1,143.473,58.656A2,2,0,0,1,140.841,59.74L130.713,55.444A2,2,0,0,1,129.642,52.848A140,140,0,0,0,133.904,-40.863A2,2,0,0,1,135.206,-43.352Z" fill="#cf93ff"/>
+<text x="173.8" y="14.9" font-size="20" fill="#cf93ff" text-anchor="middle" font-weight="700" letter-spacing="0">06</text>
+<path d="M138.857,64.215A2,2,0,0,1,139.822,66.894A155,155,0,0,1,104.145,114.799A2,2,0,0,1,101.302,114.642L94.018,106.399A2,2,0,0,1,94.171,103.594A140,140,0,0,0,126.23,60.548A2,2,0,0,1,128.872,59.598Z" fill="#6de5fa"/>
+<text x="139.6" y="110.9" font-size="20" fill="#6de5fa" text-anchor="middle" font-weight="700" letter-spacing="0">10</text>
+<path d="M97.583,117.825A2,2,0,0,1,97.298,120.657A155,155,0,0,1,-1.034,154.997A2,2,0,0,1,-3.02,152.957L-2.803,141.958A2,2,0,0,1,-0.792,139.998A140,140,0,0,0,87.771,109.07A2,2,0,0,1,90.566,109.352Z" fill="#ffdb6c"/>
+<text x="57.4" y="171.3" font-size="20" fill="#ffdb6c" text-anchor="middle" font-weight="700" letter-spacing="0">08</text>
+<path d="M-7.912,152.782A2,2,0,0,1,-10.039,154.675A155,155,0,0,1,-67.782,139.394A2,2,0,0,1,-68.695,136.697L-63.755,126.867A2,2,0,0,1,-61.095,125.966A140,140,0,0,0,-9.209,139.697A2,2,0,0,1,-7.343,141.796Z" fill="#9eacff"/>
+<text x="-44.5" y="175.2" font-size="20" fill="#9eacff" text-anchor="middle" font-weight="700" letter-spacing="0">02</text>
+<path d="M-73.033,134.429A2,2,0,0,1,-75.768,135.219A155,155,0,0,1,-141.115,64.121A2,2,0,0,1,-140.098,61.462L-130.024,57.042A2,2,0,0,1,-127.4,58.045A140,140,0,0,0,-68.559,122.064A2,2,0,0,1,-67.781,124.763Z" fill="#b7eb72"/>
+<text x="-128.1" y="124.7" font-size="20" fill="#b7eb72" text-anchor="middle" font-weight="700" letter-spacing="0">07</text>
+<path d="M-141.993,56.948A2,2,0,0,1,-144.603,55.812A155,155,0,0,1,-151.266,-33.815A2,2,0,0,1,-148.853,-35.325L-138.149,-32.785A2,2,0,0,1,-136.659,-30.405A140,140,0,0,0,-130.66,50.279A2,2,0,0,1,-131.782,52.853Z" fill="#ff82ad"/>
+<text x="-173.5" y="19.9" font-size="20" fill="#ff82ad" text-anchor="middle" font-weight="700" letter-spacing="0">04</text>
+<path d="M-147.646,-40.069A2,2,0,0,1,-149.046,-42.549A155,155,0,0,1,-99.613,-118.753A2,2,0,0,1,-96.778,-118.486L-89.819,-109.966A2,2,0,0,1,-90.081,-107.17A140,140,0,0,0,-134.583,-38.567A2,2,0,0,1,-137.029,-37.188Z" fill="#ffad68"/>
+<text x="-146" y="-87.7" font-size="20" fill="#ffad68" text-anchor="middle" font-weight="700" letter-spacing="0">03</text>
+<path d="M-92.938,-121.522A2,2,0,0,1,-92.543,-124.341A155,155,0,0,1,-6.984,-154.843A2,2,0,0,1,-4.895,-152.909L-4.543,-141.913A2,2,0,0,1,-6.45,-139.851A140,140,0,0,0,-83.474,-112.393A2,2,0,0,1,-86.255,-112.783Z" fill="#69c6ff"/>
+<text x="-58.4" y="-156.9" font-size="20" fill="#69c6ff" text-anchor="middle" font-weight="700" letter-spacing="0">05</text>
+</g>
+<text x="433" y="136" font-size="16" fill="#a6b9d2" text-anchor="start" font-weight="700" letter-spacing="1.5">COMMUNITY</text>
+<text x="768" y="136" font-size="16" fill="#a6b9d2" text-anchor="end" font-weight="700" letter-spacing="1.5">LINKS</text>
+<text x="433" y="171" font-size="20" fill="#58e1c5" text-anchor="start" font-weight="700" letter-spacing="0">01</text>
+<text x="472" y="171" font-size="20" fill="#f5f8ff" text-anchor="start" font-weight="400" letter-spacing="0">Engineering</text>
+<rect x="621" y="160" width="86" height="8" fill="#1b2a3b" rx="4"/>
+<rect x="621" y="160" width="86" height="8" fill="#58e1c5" rx="4"/>
+<text x="768" y="171" font-size="20" fill="#f5f8ff" text-anchor="end" font-weight="700" letter-spacing="0">137</text>
+<text x="433" y="203" font-size="20" fill="#cf93ff" text-anchor="start" font-weight="700" letter-spacing="0">06</text>
+<text x="472" y="203" font-size="20" fill="#f5f8ff" text-anchor="start" font-weight="400" letter-spacing="0">Investment</text>
+<rect x="621" y="192" width="86" height="8" fill="#1b2a3b" rx="4"/>
+<rect x="621" y="192" width="69.1" height="8" fill="#cf93ff" rx="4"/>
+<text x="768" y="203" font-size="20" fill="#f5f8ff" text-anchor="end" font-weight="700" letter-spacing="0">110</text>
+<text x="433" y="235" font-size="20" fill="#ffdb6c" text-anchor="start" font-weight="700" letter-spacing="0">08</text>
+<text x="472" y="235" font-size="20" fill="#f5f8ff" text-anchor="start" font-weight="400" letter-spacing="0">Data science</text>
+<rect x="621" y="224" width="86" height="8" fill="#1b2a3b" rx="4"/>
+<rect x="621" y="224" width="69.1" height="8" fill="#ffdb6c" rx="4"/>
+<text x="768" y="235" font-size="20" fill="#f5f8ff" text-anchor="end" font-weight="700" letter-spacing="0">110</text>
+<text x="433" y="267" font-size="20" fill="#b7eb72" text-anchor="start" font-weight="700" letter-spacing="0">07</text>
+<text x="472" y="267" font-size="20" fill="#f5f8ff" text-anchor="start" font-weight="400" letter-spacing="0">Product</text>
+<rect x="621" y="256" width="86" height="8" fill="#1b2a3b" rx="4"/>
+<rect x="621" y="256" width="64" height="8" fill="#b7eb72" rx="4"/>
+<text x="768" y="267" font-size="20" fill="#f5f8ff" text-anchor="end" font-weight="700" letter-spacing="0">102</text>
+<text x="433" y="299" font-size="20" fill="#ffad68" text-anchor="start" font-weight="700" letter-spacing="0">03</text>
+<text x="472" y="299" font-size="20" fill="#f5f8ff" text-anchor="start" font-weight="400" letter-spacing="0">Talent</text>
+<rect x="621" y="288" width="86" height="8" fill="#1b2a3b" rx="4"/>
+<rect x="621" y="288" width="60.3" height="8" fill="#ffad68" rx="4"/>
+<text x="768" y="299" font-size="20" fill="#f5f8ff" text-anchor="end" font-weight="700" letter-spacing="0">96</text>
+<text x="433" y="331" font-size="20" fill="#69c6ff" text-anchor="start" font-weight="700" letter-spacing="0">05</text>
+<text x="472" y="331" font-size="20" fill="#f5f8ff" text-anchor="start" font-weight="400" letter-spacing="0">Design</text>
+<rect x="621" y="320" width="86" height="8" fill="#1b2a3b" rx="4"/>
+<rect x="621" y="320" width="60.3" height="8" fill="#69c6ff" rx="4"/>
+<text x="768" y="331" font-size="20" fill="#f5f8ff" text-anchor="end" font-weight="700" letter-spacing="0">96</text>
+<text x="433" y="363" font-size="20" fill="#ff82ad" text-anchor="start" font-weight="700" letter-spacing="0">04</text>
+<text x="472" y="363" font-size="20" fill="#f5f8ff" text-anchor="start" font-weight="400" letter-spacing="0">Sales</text>
+<rect x="621" y="352" width="86" height="8" fill="#1b2a3b" rx="4"/>
+<rect x="621" y="352" width="59.6" height="8" fill="#ff82ad" rx="4"/>
+<text x="768" y="363" font-size="20" fill="#f5f8ff" text-anchor="end" font-weight="700" letter-spacing="0">95</text>
+<text x="433" y="395" font-size="20" fill="#9eacff" text-anchor="start" font-weight="700" letter-spacing="0">02</text>
+<text x="472" y="395" font-size="20" fill="#f5f8ff" text-anchor="start" font-weight="400" letter-spacing="0">Learning</text>
+<rect x="621" y="384" width="86" height="8" fill="#1b2a3b" rx="4"/>
+<rect x="621" y="384" width="40.2" height="8" fill="#9eacff" rx="4"/>
+<text x="768" y="395" font-size="20" fill="#f5f8ff" text-anchor="end" font-weight="700" letter-spacing="0">64</text>
+<text x="433" y="427" font-size="20" fill="#6de5fa" text-anchor="start" font-weight="700" letter-spacing="0">10</text>
+<text x="472" y="427" font-size="20" fill="#f5f8ff" text-anchor="start" font-weight="400" letter-spacing="0">Operations</text>
+<rect x="621" y="416" width="86" height="8" fill="#1b2a3b" rx="4"/>
+<rect x="621" y="416" width="40.2" height="8" fill="#6de5fa" rx="4"/>
+<text x="768" y="427" font-size="20" fill="#f5f8ff" text-anchor="end" font-weight="700" letter-spacing="0">64</text>
+<text x="433" y="459" font-size="20" fill="#ff8379" text-anchor="start" font-weight="700" letter-spacing="0">09</text>
+<text x="472" y="459" font-size="20" fill="#f5f8ff" text-anchor="start" font-weight="400" letter-spacing="0">Marketing</text>
+<rect x="621" y="448" width="86" height="8" fill="#1b2a3b" rx="4"/>
+<rect x="621" y="448" width="30.1" height="8" fill="#ff8379" rx="4"/>
+<text x="768" y="459" font-size="20" fill="#f5f8ff" text-anchor="end" font-weight="700" letter-spacing="0">48</text>
+</g>
+</svg>

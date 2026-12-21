@@ -1,6 +1,6 @@
 # Code of conduct
 
-LinkedIn Atlas welcomes people with different backgrounds, abilities and levels of experience. These expectations apply to project discussions, issues, reviews and events.
+Atlas welcomes people with different backgrounds, abilities and levels of experience. These expectations apply to project discussions, issues, reviews and events.
 
 ## Working together
 
