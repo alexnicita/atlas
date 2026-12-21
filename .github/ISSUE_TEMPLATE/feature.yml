@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest a new capability or a clearer way to use Atlas.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use the demo or a fictional example. Leave real files, personal details and private screenshots out of this public discussion.
+  - type: textarea
+    id: task
+    attributes:
+      label: What are you trying to learn or do?
+      description: Describe where the current experience falls short.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would a useful result look like?
+      description: Tell us how you would check the result using the demo.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What have you tried so far?
